@@ -1,5 +1,11 @@
 [
   {
+    "title": "Sua empresa está crescendo...",
+    "url": "https://www.monitorenegocios.com.br/blogs/post/suaempresaestacrescendo",
+    "date": "17.12.26",
+    "image": "https://www.monitorenegocios.com.br/capa blog empresa.png"
+  },
+  {
     "title": "Reforma Tributária 2027",
     "url": "https://www.monitorenegocios.com.br/blogs/post/reforma-tributaria-2027",
     "date": "08.12.26",
@@ -28,11 +34,5 @@
     "url": "https://www.monitorenegocios.com.br/blogs/post/consultoriahandson",
     "date": "12.10.26",
     "image": "https://www.monitorenegocios.com.br/capa blog mne -3--1.png"
-  },
-  {
-    "title": "A Gestão antes da tecnologia",
-    "url": "https://www.monitorenegocios.com.br/blogs/post/gestaoantesdatecnologia",
-    "date": "28.09.26",
-    "image": "https://www.monitorenegocios.com.br/capa blog mne -2--1.png"
   }
 ]
