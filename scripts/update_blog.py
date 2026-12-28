@@ -6,7 +6,7 @@ from html import unescape
 from urllib.parse import urljoin
 from datetime import datetime
 
-RSS_URL = "https://www.monitorenegocios.com.br/blogs/feed"
+RSS_URL = "https://www.monitorenegocios.com.br/insights/feed"
 OUTPUT_FILE = "data/posts.json"
 MAX_POSTS = 6
 
